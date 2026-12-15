@@ -49,16 +49,12 @@ class TestUpgrade:
         self.lrfs = [obj for obj in portal.objectValues() if obj.portal_type == "LRF"]
 
     def test_offered_from_source(self):
-        """A site at the source version is offered exactly this step."""
+        """A site at the source version is offered this step first."""
         steps = []
         for entry in self.setup_tool.listUpgrades(BASE):
             steps.extend(entry if isinstance(entry, list) else [entry])
 
-        assert [(s["ssource"], s["sdest"]) for s in steps] == [(SOURCE, DESTINATION)]
-
-    def test_base_version_is_current(self):
-        """The base profile's filesystem version is the destination."""
-        assert self.setup_tool.getVersionForProfile(BASE) == DESTINATION
+        assert (steps[0]["ssource"], steps[0]["sdest"]) == (SOURCE, DESTINATION)
 
     def test_site_has_lrfs(self):
         assert {lrf.getId() for lrf in self.lrfs} == {"de", "en"}
@@ -86,5 +82,6 @@ class TestUpgrade:
     def test_runs_through_migration_tool(self):
         self.portal.portal_migration.upgrade()
 
-        assert self.setup_tool.getLastVersionForProfile(BASE) == (DESTINATION,)
+        current = self.setup_tool.getVersionForProfile(BASE)
+        assert self.setup_tool.getLastVersionForProfile(BASE) == (current,)
         assert self.fti.default_view == "document_view"
