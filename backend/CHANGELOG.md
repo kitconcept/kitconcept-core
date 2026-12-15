@@ -9,6 +9,13 @@
 
 <!-- towncrier release notes start -->
 
+## 1.0.8 (2026-12-15)
+
+
+### Bug fixes:
+
+- Update to Plone 6.1.7. Includes security fixes. @davisagli 
+
 ## 1.0.7 (2026-11-11)
 
 

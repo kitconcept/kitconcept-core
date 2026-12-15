@@ -7,6 +7,29 @@
 -->
 
 <!-- towncrier release notes start -->
+## 1.0.8 (2026-12-15)
+
+### Backend
+
+
+#### Bug fixes:
+
+- Update to Plone 6.1.7. Includes security fixes. @davisagli 
+
+
+
+### Frontend
+
+No significant changes.
+
+
+### Project
+
+No significant changes.
+
+
+
+
 ## 1.0.7 (2026-11-11)
 
 ### Backend

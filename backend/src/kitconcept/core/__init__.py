@@ -5,7 +5,7 @@ from zope.i18nmessageid import MessageFactory
 import logging
 
 
-__version__ = "1.0.7"
+__version__ = "1.0.8"
 
 PACKAGE_NAME = "kitconcept.core"
 DEFAULT_PROFILE = f"{PACKAGE_NAME}:base"
