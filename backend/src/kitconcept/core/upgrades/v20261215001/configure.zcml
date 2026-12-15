@@ -1,0 +1,17 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:genericsetup="http://namespaces.zope.org/genericsetup"
+    >
+
+  <genericsetup:upgradeSteps
+      profile="kitconcept.core:base"
+      source="20261124002"
+      destination="20261215001"
+      >
+    <genericsetup:upgradeStep
+        title="Upgrade dependencies for Plone 6.2.4"
+        handler="..utils.null_upgrade_step"
+        />
+  </genericsetup:upgradeSteps>
+
+</configure>

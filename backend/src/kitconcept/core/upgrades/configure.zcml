@@ -23,5 +23,6 @@
   <include package=".v20261123001" />
   <include package=".v20261124001" />
   <include package=".v20261124002" />
+  <include package=".v20261215001" />
 
 </configure>
