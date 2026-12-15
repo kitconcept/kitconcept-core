@@ -58,7 +58,7 @@ class TestMigrationToolVersions:
                 },
             ],
             ["Zope", "5.14.2"],
-            ["CMFPlone", "6.1.6"],
+            ["CMFPlone", "6.1.7"],
         ],
     )
     def test_coreVersions(self, key: str, expected: str):
