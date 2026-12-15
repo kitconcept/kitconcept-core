@@ -7,6 +7,29 @@
 -->
 
 <!-- towncrier release notes start -->
+## 2.2.2 (2026-12-15)
+
+### Backend
+
+
+#### Bug fixes:
+
+- Update to Plone 6.2.4. Includes security fixes. @davisagli 
+
+
+
+### Frontend
+
+No significant changes.
+
+
+### Project
+
+No significant changes.
+
+
+
+
 ## 2.2.1 (2026-11-24)
 
 ### Backend
